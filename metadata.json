@@ -1,0 +1,7 @@
+{
+  "name": "shoxa_0001 AI",
+  "description": "A cyberpunk, hacker-themed AI chat interface inspired by terminal aesthetics. Features a Matrix-style background and a secure, dark-mode chat environment.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
